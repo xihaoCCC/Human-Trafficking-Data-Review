@@ -8,7 +8,7 @@ Working research inventory, 20 December 2026. This repository contains original 
 
 1. Start with [sources.csv](sources.csv) for access routes and [assessment.csv](assessment.csv) for the observation unit, sampling process, possible uses and main limitation. Join on the persistent ID. A = victim or relationship, B = international statistics, C = national reporting, D = legal texts, E = policy.
 2. Check [methods](METHODS.md) before interpreting a cell. [Screening decisions](screening.csv) cover additional candidates outside the working set.
-3. [Numerical profiles](results/metrics.csv) and [input checksums](results/sha256.csv) describe the 12 directly profiled files. The other five are documented through public samples or index entries. They have no inferred corpus-wide counts.
+3. [Numerical profiles](results/metrics.csv) and [input checksums](results/sha256.csv) describe the 12 automatically retrieved resources. Two additional profiles are in [additional.csv](results/additional.csv). The other five are documented through public samples or index entries. They have no inferred corpus-wide counts.
 
 ### Reproduce
 
@@ -18,6 +18,7 @@ Use Python 3.11+ with Poppler (pdftotext) installed. Review each provider's acce
     python profile_resources.py ../private-cache
     python validate.py ../private-cache
     python sensitivity.py ../private-cache
+    python additional.py ../manual-inputs
     git diff -- results/
 
 Use an unchanged checkout for comparison. A changed hash means the bytes differ. Inspect release versions and schema before comparing results. If access fails, obtain the same file from its provider or report the failure. Do not fill in guessed figures.
@@ -27,3 +28,7 @@ Use an unchanged checkout for comparison. A changed hash means the bytes differ.
 ### Attribution
 
 Cite the original producer and release for data. Cite this inventory and its version for the comparative coding, resource selection and computed profiles. Use the commit permalink for an exact snapshot. This is a preliminary research artifact, not a peer-reviewed publication. Provider rights and conditions apply separately from this repository's license.
+
+### Manual inputs
+
+For the additional.py step only, put the three D.4 CSVs and both E.4 Stata downloads (retain the Stata 13 ZIP) in a separate private manual-inputs folder. Use the DOI links in sources.csv and [this filename list](results/additional_hashes.csv). Do not upload these inputs to GitHub. The D.4 files may contain sensitive personal information. No individual judgments are needed.

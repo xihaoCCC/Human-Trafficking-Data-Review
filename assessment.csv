@@ -1,18 +1,20 @@
 id,unit,scope,selection,tabular,series,text,policy,limit,check
-A.1,synthetic profile,2002–2024,assistance and hotline records,Y,C,N,N,synthetic profiles lack a population comparison group,Group dated rows by registration year.
-A.2,de-identified record,2002–2021,assisted or identified persons,Y,C,N,N,privacy transformations alter observed distributions,Check retained years before grouping.
-A.3,synthetic relationship profile,2005–2022,reported relationships,Y,C,N,N,grouped years and no real network identities,Use the supplied period bins.
-B.1,series,2014–2023,detected victims,N,Y,N,N,overlapping breakdowns and small counts,Keep bounded cells distinct from zero.
-B.2,series,2014–2023,justice stages,N,Y,N,N,successive stages do not follow a single cohort,Choose one procedural stage.
-B.3,series,2014–2023,recorded offences,N,Y,N,N,national offence definitions differ,Compare a single offence definition.
-B.4,statistical cell,2008–2024,registered victims,N,Y,N,N,units and geographic aggregates overlap,Fix unit and geography.
-B.5,statistical cell,2008–2024,legal status records,N,Y,N,N,sex and legal status totals overlap,Select one status and sex breakdown.
-C.1,referral group,year to Sep 2026,modern slavery referrals,N,Y,N,N,broader than trafficking and repeated pivot views,Use one pivot and sum referral counts.
-C.2,measure by geography and year,1998–2025 table,police records code 1525,N,Y,N,N,exclude inapplicable years and distinguish statutes,Hold statute and measure constant.
-C.3,summary table,US 2025 example,voluntary hotline contacts,N,N,N,N,awareness and access shape who contacts the hotline,One summary cannot establish a trend.
-D.1,case summary,international,selected judicial proceedings,C,N,Y,N,selection and inconsistent narrative detail,Code passages to derive profiles.
-D.2,index entry,European domestic cases,GRETA evaluations and submissions,N,N,C,N,metadata verified only and judgment availability varies,Obtain and check the linked decision.
-D.3,case digest,October 2024,selected European Court decisions,N,N,Y,N,curated summaries may omit procedural context,Separate case summaries from headings.
-E.1,country narrative,2024 edition,US government assessments,N,N,Y,Y,requires edition control and independent outcome evidence,Distinguish assessment from outcome.
-E.2,country-year,2000–2010,coded national policies,N,Y,N,Y,composite score availability varies,Inspect components before combining.
-E.3,country evaluation,third round,convention monitoring,N,N,Y,Y,evaluation rounds span different calendar years,Match the round and evaluation period.
+A.1,synthetic profile,2002–2024,assistance and hotline records,Direct,Needs work,Absent,Absent,synthetic profiles lack a population comparison group,Group dated rows by registration year.
+A.2,de-identified record,2002–2021,assisted or identified persons,Direct,Needs work,Absent,Absent,privacy transformations alter observed distributions,Check retained years before grouping.
+A.3,synthetic relationship profile,2005–2022,reported relationships,Direct,Needs work,Absent,Absent,grouped years and no real network identities,Use the supplied period bins.
+B.1,series,2014–2023,detected victims,Absent,Direct,Absent,Absent,overlapping breakdowns and small counts,Keep bounded cells distinct from zero.
+B.2,series,2014–2023,justice stages,Absent,Direct,Absent,Absent,successive stages do not follow a single cohort,Choose one procedural stage.
+B.3,series,2014–2023,recorded offences,Absent,Direct,Absent,Absent,national offence definitions differ,Compare a single offence definition.
+B.4,statistical cell,2008–2024,registered victims,Absent,Direct,Absent,Absent,units and geographic aggregates overlap,Fix unit and geography.
+B.5,statistical cell,2008–2024,legal status records,Absent,Direct,Absent,Absent,sex and legal status totals overlap,Select one status and sex breakdown.
+C.1,referral group,year to Sep 2026,modern slavery referrals,Absent,Direct,Absent,Absent,broader than trafficking and repeated pivot views,Use one pivot and sum referral counts.
+C.2,measure by geography and year,1998–2025 table,police records code 1525,Absent,Direct,Absent,Absent,exclude inapplicable years and distinguish statutes,Hold statute and measure constant.
+C.3,summary table,US 2025 example,voluntary hotline contacts,Absent,Absent,Absent,Absent,awareness and access shape who contacts the hotline,One summary cannot establish a trend.
+D.1,case summary,international,selected judicial proceedings,Needs work,Absent,Direct,Absent,selection and inconsistent narrative detail,Code passages to derive profiles.
+D.2,index entry,European domestic cases,GRETA evaluations and submissions,Absent,Absent,Needs work,Absent,metadata verified only and judgment availability varies,Obtain and check the linked decision.
+D.3,case digest,October 2024,selected European Court decisions,Absent,Absent,Direct,Absent,curated summaries may omit procedural context,Separate case summaries from headings.
+D.4,decision extract,2023–2024,Indonesian district court decisions,Needs work,Absent,Direct,Absent,extracted sections may include sensitive identities and omissions,Check flags and separate parties.
+E.1,country narrative,2024 edition,US government assessments,Absent,Absent,Direct,Direct,requires edition control and independent outcome evidence,Distinguish assessment from outcome.
+E.2,country-year,2000–2010,coded national policies,Absent,Direct,Absent,Direct,composite score availability varies,Inspect components before combining.
+E.3,country evaluation,third round,convention monitoring,Absent,Absent,Direct,Direct,evaluation rounds span different calendar years,Match the round and evaluation period.
+E.4,country-year,2001–2011,TIP report coding and supplementary sources,Absent,Direct,Absent,Direct,report years differ from event years,Check report years and coverage.

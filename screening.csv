@@ -1,7 +1,5 @@
 id,candidate,decision,reason
-C.4,NIBRS,hold,Public use documented but exact extract and local HT subset not tested
-D.4,Indonesian court decisions,hold,Metadata accessible but CSV retrieval did not complete
-E.4,Frank HTI,hold,Metadata accessible but data file retrieval did not complete
+C.4,NIBRS 2023 ICPSR 39270,documentation only,Public-use catalog and codebook verified but no extract records inspected. Incident V20061 and victim V4007 use 641 and 642 in the first offense slot. Check all relevant slots. https://www.icpsr.umich.edu/web/NACJD/studies/39270
 X.1,Colombia municipal data,hold,Unresolved year range and file access
 X.2,ILAB list of goods,exclude,No isolated trafficking-specific measure in selected list
 X.3,Global Slavery Index,exclude,Broader modeled construct
