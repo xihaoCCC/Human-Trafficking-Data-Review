@@ -1,0 +1,14 @@
+id,measure,numerator,denominator,percent
+A.1,both_blank,107131,268515,39.9
+A.1,both_marked,9211,268515,3.4
+A.1,labour_only_marked,60994,268515,22.7
+A.1,sexual_only_marked,91179,268515,34.0
+B.1,nonblank,32874,78110,42.1
+B.1,literal_zero_among_nonblank,8974,32874,27.3
+B.1,bounded_among_nonblank,8236,32874,25.1
+B.2,nonblank,18649,47480,39.3
+B.2,literal_zero_among_nonblank,6303,18649,33.8
+B.2,bounded_among_nonblank,3751,18649,20.1
+B.3,nonblank,1093,1610,67.9
+B.3,literal_zero_among_nonblank,75,1093,6.9
+B.3,bounded_among_nonblank,132,1093,12.1

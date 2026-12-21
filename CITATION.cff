@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the specific version of this research inventory for its comparisons. Cite original providers for their data."
+title: "The Human Trafficking Data Landscape: A Comparative Assessment of Public Resources and Their Limits for AI and Data Science Research — Research Inventory"
+type: dataset
+authors:
+  - family-names: Cao
+    given-names: Xihao
+repository-code: "https://github.com/xihaoCCC/Human-Trafficking-Data-Review"
+version: "0.2.0"
+date-released: "2026-12-20"

@@ -1,0 +1,18 @@
+id,resource,access,format,page,profile_url,sample_or_evidence
+A.1,CTDC Global Synthetic v2026,AC1,CSV,https://www.ctdatacollaborative.org/page/global-synthetic-dataset,https://www.ctdatacollaborative.org/sites/g/files/tmzbdl2011/files/2026-04/ctdc_global_synthetic_data_v2026.csv,
+A.2,CTDC Global K-anonymized July 2021,AC1,XLSX,https://www.ctdatacollaborative.org/page/global-k-anonymized-dataset,https://www.ctdatacollaborative.org/sites/g/files/tmzbdl2011/files/The%20Global%20K-anon%20Dataset%2015%20July%202021.xlsx,
+A.3,CTDC Victim–Perpetrator Synthetic,AC1,CSV,https://www.ctdatacollaborative.org/global-victim-perpetrator-synthetic-dataset,https://www.ctdatacollaborative.org/sites/g/files/tmzbdl2011/files/2023-01/CTDC_VPsynthetic_condensed.csv,
+B.1,UNODC GLOTIP Detected victims,AC1,CSV/XLSX/API,https://data.unodc.org/datareport/tip-victims,https://data.unodc.org/datareport/tip-victims?submitted=1&year_start=2014&year_end=2023&limit=25&download=csv,
+B.2,UNODC GLOTIP Criminal justice response,AC1,CSV/XLSX/API,https://data.unodc.org/datareport/tip-cjs,https://data.unodc.org/datareport/tip-cjs?submitted=1&year_start=2014&year_end=2023&limit=25&download=csv,
+B.3,UNODC GLOTIP Offences,AC1,CSV/XLSX/API,https://data.unodc.org/datareport/tip-offences,https://data.unodc.org/datareport/tip-offences?submitted=1&year_start=2014&year_end=2023&limit=25&download=csv,
+B.4,Eurostat crim_thb_vexp,AC1,JSON-stat,https://ec.europa.eu/eurostat/databrowser/view/crim_thb_vexp/default/table?lang=en,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/crim_thb_vexp?lang=en,
+B.5,Eurostat crim_thb_sex,AC1,JSON-stat,https://ec.europa.eu/eurostat/databrowser/view/crim_thb_sex/default/table?lang=en,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/crim_thb_sex?lang=en,
+C.1,UK Home Office NRM and DtN,AC1,XLSX/ODS,https://www.gov.uk/government/statistics/modern-slavery-nrm-and-dtn-statistics-year-ending-september-2026,https://assets.publishing.service.gov.uk/media/6b11a480ca4cdd1152c69780/national-referral-mechanism-statistics-year-to-september-2026-pivot-tables.xlsx,
+C.2,Statistics Canada Table 35-10-0177-01 code 1525,AC1,ZIP/CSV,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510017701,https://www150.statcan.gc.ca/n1/tbl/csv/35100177-eng.zip,
+C.3,National Human Trafficking Hotline US statistics,AC2,HTML,https://humantraffickinghotline.org/en/statistics,,
+D.1,UNODC SHERLOC Trafficking in persons facet,AC2,HTML and linked documents,https://sherloc.unodc.org/cld/v3/sherloc/cldb/search.html,,https://sherloc.unodc.org/cld/en/case-law-doc/traffickingpersonscrimetype/mkd/2008/verdict_iv_kok.br.56_08.html
+D.2,HUDOC-GRETA domestic case-law index,AC2,HTML record metadata,https://hudoc.greta.coe.int/,,https://www.coe.int/en/web/anti-human-trafficking/-/launch-of-a-new-database-of-domestic-case-law-on-human-trafficking
+D.3,ECtHR trafficking factsheet (Oct 2024),AC1,PDF,https://www.echr.coe.int/documents/d/echr/fs_trafficking_eng,https://www.echr.coe.int/documents/d/echr/fs_trafficking_eng,https://hudoc.echr.coe.int/eng?i=001-207927
+E.1,US State Department TIP country narratives (2024),AC2,HTML,https://2021-2025.state.gov/reports/2024-trafficking-in-persons-report/,,https://www.ecoi.net/en/document/2111691.html
+E.2,3P Anti-trafficking Policy Index,AC1,XLSX,https://www.uni-goettingen.de/en/anti-trafficking-policy-index/204468.html,https://www.uni-goettingen.de/de/document/download/c6a68ba41be5ed7581d6b3fa62f9b923.xlsx/3P%20Index%202000-2010.xlsx,
+E.3,GRETA country evaluations (third round),AC2,PDF series,https://www.coe.int/en/web/anti-human-trafficking/country-reports-and-evaluation-rounds,,https://rm.coe.int/greta-third-evalution-report-on-ireland/1680a84332

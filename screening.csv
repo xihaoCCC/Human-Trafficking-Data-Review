@@ -1,0 +1,11 @@
+id,candidate,decision,reason
+C.4,NIBRS,hold,Public use documented but exact extract and local HT subset not tested
+D.4,Indonesian court decisions,hold,Metadata accessible but CSV retrieval did not complete
+E.4,Frank HTI,hold,Metadata accessible but data file retrieval did not complete
+X.1,Colombia municipal data,hold,Unresolved year range and file access
+X.2,ILAB list of goods,exclude,No isolated trafficking-specific measure in selected list
+X.3,Global Slavery Index,exclude,Broader modeled construct
+X.4,Arkansas HT Study,hold,No verified public file
+X.5,SMU data warehouse,exclude,Secure data arrangements
+X.6,HTGEN,hold,Release not retrieved
+X.7,IDTraffickers,exclude,Conditional sharing and proxy task
